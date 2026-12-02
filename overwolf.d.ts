@@ -4513,6 +4513,14 @@ declare namespace overwolf.streaming {
      * the recording stops (or stops on an error), which names the last file.
      */
     next_file: string;
+    /** The overwolf://media/recordings/ URL of file_name. */
+    url: string;
+    /**
+     * A start time in whole seconds plus duration, in milliseconds since
+     * 1970-01-01 UTC. Not frame accurate.
+     */
+    lastFramePTS: number;
+    extra: string;
   }
 
   interface SupportedEncodersUpdatedEvent {
