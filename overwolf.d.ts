@@ -801,6 +801,7 @@ declare namespace overwolf.media.replays {
     thumbnail_path?: string;
     thumbnail_encoded_path?: string;
     start_time?: number;
+    extra?: string;
   }
 
   interface StartReplayResult extends streaming.StartCaptureResult {
